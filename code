@@ -1,0 +1,59 @@
+# ======================================
+#   KALKULATOR SEDERHANA SMK (LOOPING)
+#   Bisa digunakan berkali-kali
+# ======================================
+
+def tambah(a, b):
+    return a + b
+
+def kurang(a, b):
+    return a - b
+
+def kali(a, b):
+    return a * b
+
+def bagi(a, b):
+    if b == 0:
+        return "Error: Tidak bisa membagi dengan nol!"
+    return a / b
+
+def pangkat(a, b):
+    return a ** b
+
+
+# ===== Program Utama (Loop) =====
+while True:
+    print("\n=== KALKULATOR SEDERHANA ===")
+    print("1. Pertambahan")
+    print("2. Pengurangan")
+    print("3. Perkalian")
+    print("4. Pembagian")
+    print("5. Perpangkatan")
+    print("0. Keluar")
+
+    pilihan = input("Pilih operasi (0/1/2/3/4/5): ")
+
+    if pilihan == "0":
+        print("Program selesai. Terima kasih!")
+        break
+
+    x = float(input("Masukkan angka pertama : "))
+    y = float(input("Masukkan angka kedua   : "))
+
+    if pilihan == "1":
+        print(f"Hasil pertambahan = {tambah(x, y)}")
+
+    elif pilihan == "2":
+        print(f"Hasil pengurangan = {kurang(x, y)}")
+
+    elif pilihan == "3":
+        print(f"Hasil perkalian = {kali(x, y)}")
+
+    elif pilihan == "4":
+        print(f"Hasil pembagian = {bagi(x, y)}")
+
+    elif pilihan == "5":
+        print(f"Hasil perpangkatan = {pangkat(x, y)}")
+
+    else:
+        print("Pilihan tidak valid, coba
